@@ -1,4 +1,4 @@
-# Agent Connector Platform
+## Agent Connector Platform
 
 Welcome to the documentation for the Agent Connector Platform.
 
