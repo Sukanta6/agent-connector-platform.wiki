@@ -1,14 +1,27 @@
 # Agent Connector Platform
 
-An AI Agent-driven system that can call external systems using a JSON-driven connector tool. Designed to run on Local, Docker, Kubernetes, or Databricks.
+Welcome to the documentation for the Agent Connector Platform.
 
-## Components
-- Agent Service (decision-making)
-- Tool Service (external system connector)
-- JSON-based tool contract
-- Cloud-native deployment support
+This project demonstrates an AI Agent that can call external systems through a modular Tool Service using structured JSON.
 
-## Goals
-- Modular tool execution
-- Agent-compatible interface
-- Platform-independent runtime
+---
+
+## 📚 Documentation Index
+
+- 🧠 [Architecture](Architecture)
+- 🔌 [Tool Service](Tool-Service)
+- 🤖 [Agent Service](Agent-Service)
+
+---
+
+## 🚀 System Overview
+
+```mermaid
+flowchart LR
+    User --> Agent
+    Agent -->|JSON Tool Call| ToolService
+    ToolService --> ExternalSystem
+    ExternalSystem --> ToolService
+    ToolService --> Agent
+    Agent --> User
+```
