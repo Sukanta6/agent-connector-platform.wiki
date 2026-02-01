@@ -1,6 +1,6 @@
 ## Project Structure
 
-
+```
 AGENT-CONNECTOR-PLATFORM
 ├── README.md
 ├── requirements.txt
@@ -41,3 +41,4 @@ AGENT-CONNECTOR-PLATFORM
     ├── __init__.py
     ├── logger.py
     └── __pycache__
+```
